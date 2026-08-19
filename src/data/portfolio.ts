@@ -1,3 +1,5 @@
+import imagemSIGEP from "../assets/ImagemSIGEP.png"
+
 export type Projeto = {
   titulo: string
   descricao: string
@@ -24,9 +26,9 @@ export const projetos: Projeto[] = [
     descricao:
       "Este projeto visa desenvolver uma solução tecnológica para otimizar a gestão de presídios, melhorando a eficiência operacional e a segurança.",
     tecnologias: ["React", "TypeScript", "Tailwind CSS"],
-    repositorio: "https://github.com/",
-    // imagem: "/projetos/sigep.png",
-    // imagemAlt: "Tela inicial do sistema SIGEP",
+    repositorio: "https://github.com/MrSmile100/SIGEP/tree/main",
+    imagem: imagemSIGEP,
+    imagemAlt: "Tela do sistema SIGEP",
   },
   {
     titulo: "Outro projeto",

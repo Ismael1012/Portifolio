@@ -12,8 +12,16 @@ function Projetos() {
         {projetos.map((projeto, indice) => (
           <article
             key={projeto.titulo}
-            className="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-cyan-400/40"
+            className="group relative flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-white/10 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-cyan-400/40"
           >
+            <a
+              className="absolute inset-0 z-10 rounded-2xl"
+              href={projeto.repositorio}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Abrir o repositório do projeto ${projeto.titulo}`}
+            />
+
             <div className="relative aspect-video overflow-hidden border-b border-white/10 bg-slate-900">
               {projeto.imagem ? (
                 <img
@@ -71,17 +79,12 @@ function Projetos() {
               </ul>
 
               <div className="mt-7 flex gap-5 text-sm font-medium">
-                <a
-                  className="text-slate-300 transition hover:text-cyan-400"
-                  href={projeto.repositorio}
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <span className="text-slate-300 transition group-hover:text-cyan-400">
                   GitHub
-                </a>
+                </span>
                 {projeto.demonstracao && (
                   <a
-                    className="text-slate-300 transition hover:text-cyan-400"
+                    className="relative z-20 text-slate-300 transition hover:text-cyan-400"
                     href={projeto.demonstracao}
                     target="_blank"
                     rel="noreferrer"

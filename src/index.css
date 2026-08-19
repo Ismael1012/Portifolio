@@ -23,6 +23,22 @@ button:focus-visible {
   outline-offset: 4px;
 }
 
+@keyframes portfolio-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.animate-float {
+  animation: portfolio-float 5s ease-in-out infinite;
+  will-change: transform;
+}
+
 @layer components {
   .section-label {
     @apply mb-3 font-mono text-sm uppercase tracking-[0.2em] text-cyan-400;
