@@ -1,4 +1,6 @@
 import imagemSIGEP from "../assets/ImagemSIGEP.png"
+import imagemPegaLadrao from "../assets/Pega_Ladrao.png"
+import imagemReqMind from "../assets/ReqMind.png"
 
 export type Projeto = {
   titulo: string
@@ -33,15 +35,19 @@ export const projetos: Projeto[] = [
   {
     titulo: "Outro projeto",
     descricao:
-      "Destaque aqui uma funcionalidade interessante ou um aprendizado importante desse projeto.",
+      "Pega Ladrão é um jogo de tabuleiro em que os guardas tentam cercar o ladrão antes que ele roube o tesouro do castelo e volte à sua base.",
     tecnologias: ["JavaScript", "HTML", "CSS"],
-    repositorio: "https://github.com/",
+    repositorio: "https://github.com/Ismael1012/Pega_Ladrao",
+    imagem: imagemPegaLadrao,
+    imagemAlt: "Imagem do jogo Pega Ladrão",
   },
   {
     titulo: "Projeto em desenvolvimento",
     descricao:
-      "Você também pode apresentar um trabalho em andamento e contar quais serão os próximos passos.",
+      "O ReqMind usa agentes de IA para extrair, classificar e revisar requisitos de software a partir de descrições textuais.",
     tecnologias: ["React", "API REST"],
-    repositorio: "https://github.com/",
+    repositorio: "https://github.com/Ismael1012/ReqMind",
+    imagem: imagemReqMind,
+    imagemAlt: "Tela do sistema ReqMind",
   },
 ]
